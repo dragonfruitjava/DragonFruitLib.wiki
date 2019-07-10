@@ -1,2 +1,1 @@
-Documentation: 
-<link to docs>
+Documentation: [link to docs]
