@@ -18,3 +18,9 @@ Returns the X value of a vector.
 myVector.getY();
 ```
 Returns the Y value of a vector.
+
+### Vector2#toString();
+```java
+myVector.toString();
+```
+Converts a vector to a string.
