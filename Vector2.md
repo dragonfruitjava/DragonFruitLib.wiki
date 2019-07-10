@@ -9,6 +9,6 @@ Vector2 myVector = new Vector2(1f, 2f);
 
 #### Vector2#getX();
 ```java
-
+myVector.getX();
 ```
 Returns the X value of a vector.
